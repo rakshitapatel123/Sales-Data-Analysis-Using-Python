@@ -1,4 +1,4 @@
-📊 Sales Data Analysis Using Python
+# 📊 Sales Data Analysis Using Python
 📌 Project Overview
 
 This project focuses on analyzing a Sample Superstore sales dataset using Python. The objective is to explore sales performance, profitability, customer segments, product categories, shipping methods and discount strategies.
